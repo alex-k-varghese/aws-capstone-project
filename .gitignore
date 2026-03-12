@@ -1,0 +1,24 @@
+# Terraform State Files
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+# Terraform Cache and Lock Files
+.terraform/
+.terraform.lock.hcl
+
+# Terraform Variable Files with Secrets
+terraform.tfvars
+*.tfvars
+!terraform.auto.tfvars.example
+
+# AWS Credentials (NEVER commit credentials)
+.aws/
+~/.aws/
+.terraformrc
+.env
+
+# Generated Files
+lambda.zip
+*.zip
